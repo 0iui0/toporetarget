@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Data
+data/*.obj
+data/*.stl
+*.npz
+*.npy
+
+# Checkpoints
+checkpoints/
+*.pt
+*.pth
+
+# Logs
+*.log
+tmp/
+
+# MuJoCo temp
+/tmp/
